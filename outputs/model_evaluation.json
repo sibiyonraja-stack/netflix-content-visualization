@@ -1,0 +1,181 @@
+{
+  "classification_task": {
+    "target": "Content Type (0 = Movie, 1 = TV Show)",
+    "train_samples": 96,
+    "test_samples": 24,
+    "features_used": [
+      "release_year",
+      "has_director",
+      "country_count",
+      "genre_count",
+      "cast_count",
+      "description_word_count",
+      "rating_TV-MA",
+      "rating_R",
+      "rating_TV-14",
+      "rating_PG-13",
+      "rating_PG",
+      "country_United States",
+      "country_United Kingdom",
+      "country_India",
+      "country_South Korea",
+      "country_Spain",
+      "country_France",
+      "theme_drama",
+      "theme_comedy",
+      "theme_action",
+      "theme_crime",
+      "theme_thriller_mystery",
+      "theme_horror",
+      "theme_scifi_fantasy",
+      "theme_documentary",
+      "theme_romance",
+      "theme_kids_family",
+      "theme_anime",
+      "theme_international"
+    ],
+    "logistic_regression": {
+      "accuracy": 0.9167,
+      "precision": 0.9167,
+      "recall": 0.9167,
+      "f1_score": 0.9167,
+      "confusion_matrix": {
+        "tn": 11,
+        "fp": 1,
+        "fn": 1,
+        "tp": 11
+      }
+    },
+    "naive_bayes": {
+      "accuracy": 0.9167,
+      "precision": 0.9167,
+      "recall": 0.9167,
+      "f1_score": 0.9167,
+      "confusion_matrix": {
+        "tn": 11,
+        "fp": 1,
+        "fn": 1,
+        "tp": 11
+      }
+    },
+    "top_feature_weights": [
+      {
+        "feature": "has_director",
+        "weight": -2.5354,
+        "abs_weight": 2.5354
+      },
+      {
+        "feature": "rating_TV-MA",
+        "weight": 1.3503,
+        "abs_weight": 1.3503
+      },
+      {
+        "feature": "theme_crime",
+        "weight": 1.336,
+        "abs_weight": 1.336
+      },
+      {
+        "feature": "rating_R",
+        "weight": -1.238,
+        "abs_weight": 1.238
+      },
+      {
+        "feature": "theme_action",
+        "weight": -0.9958,
+        "abs_weight": 0.9958
+      },
+      {
+        "feature": "rating_PG",
+        "weight": -0.7783,
+        "abs_weight": 0.7783
+      },
+      {
+        "feature": "rating_PG-13",
+        "weight": -0.7773,
+        "abs_weight": 0.7773
+      },
+      {
+        "feature": "theme_anime",
+        "weight": 0.6897,
+        "abs_weight": 0.6897
+      },
+      {
+        "feature": "release_year",
+        "weight": 0.6684,
+        "abs_weight": 0.6684
+      },
+      {
+        "feature": "cast_count",
+        "weight": 0.6594,
+        "abs_weight": 0.6594
+      },
+      {
+        "feature": "theme_thriller_mystery",
+        "weight": -0.6181,
+        "abs_weight": 0.6181
+      },
+      {
+        "feature": "theme_kids_family",
+        "weight": -0.6052,
+        "abs_weight": 0.6052
+      }
+    ]
+  },
+  "regression_task": {
+    "target": "Movie Runtime (minutes)",
+    "train_samples": 47,
+    "test_samples": 12,
+    "ridge_regression": {
+      "mae_minutes": 19.51,
+      "rmse_minutes": 24.8,
+      "r2_score": 0.3817
+    },
+    "mean_baseline": {
+      "mae_minutes": 19.89,
+      "rmse_minutes": 34.75,
+      "r2_score": -0.2137
+    },
+    "sample_predictions": [
+      {
+        "title": "The Power of the Dog",
+        "actual_min": 128.0,
+        "predicted_min": 144.3
+      },
+      {
+        "title": "Athena",
+        "actual_min": 99.0,
+        "predicted_min": 151.2
+      },
+      {
+        "title": "The Two Popes",
+        "actual_min": 126.0,
+        "predicted_min": 111.2
+      },
+      {
+        "title": "The Social Dilemma",
+        "actual_min": 94.0,
+        "predicted_min": 103.6
+      },
+      {
+        "title": "Extraction",
+        "actual_min": 117.0,
+        "predicted_min": 126.3
+      },
+      {
+        "title": "Your Name.",
+        "actual_min": 106.0,
+        "predicted_min": 99.2
+      },
+      {
+        "title": "Tick Tick... Boom!",
+        "actual_min": 115.0,
+        "predicted_min": 138.6
+      },
+      {
+        "title": "Rebel Ridge",
+        "actual_min": 131.0,
+        "predicted_min": 131.0
+      }
+    ]
+  }
+}

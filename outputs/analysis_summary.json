@@ -1,0 +1,152 @@
+{
+  "total_titles": 120,
+  "type_counts": {
+    "TV Show": 61,
+    "Movie": 59
+  },
+  "movie_share_pct": 49.2,
+  "show_share_pct": 50.8,
+  "release_year_range": {
+    "min": 1993,
+    "max": 2024,
+    "peak_year": 2019,
+    "peak_count": 19
+  },
+  "median_release_to_netflix_lag_years": 0.0,
+  "movie_runtime_stats": {
+    "count": 59,
+    "mean_min": 119.9,
+    "median_min": 120.0,
+    "std_min": 36.0,
+    "min_min": 12,
+    "max_min": 224,
+    "q25_min": 104.0,
+    "q75_min": 135.0
+  },
+  "tv_show_single_season_pct": 37.7,
+  "mature_share_pct": 63.3,
+  "international_share_pct": 43.3,
+  "movie_year_runtime_correlation": -0.242,
+  "top_genres": [
+    {
+      "genre": "Dramas",
+      "count": 33
+    },
+    {
+      "genre": "TV Dramas",
+      "count": 32
+    },
+    {
+      "genre": "International TV Shows",
+      "count": 30
+    },
+    {
+      "genre": "International Movies",
+      "count": 22
+    },
+    {
+      "genre": "Crime TV Shows",
+      "count": 16
+    },
+    {
+      "genre": "Comedies",
+      "count": 14
+    },
+    {
+      "genre": "Action & Adventure",
+      "count": 14
+    },
+    {
+      "genre": "TV Action & Adventure",
+      "count": 12
+    },
+    {
+      "genre": "Children & Family Movies",
+      "count": 11
+    },
+    {
+      "genre": "British TV Shows",
+      "count": 11
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "United States",
+      "count": 60
+    },
+    {
+      "country": "United Kingdom",
+      "count": 18
+    },
+    {
+      "country": "India",
+      "count": 10
+    },
+    {
+      "country": "South Korea",
+      "count": 9
+    },
+    {
+      "country": "France",
+      "count": 7
+    },
+    {
+      "country": "Canada",
+      "count": 7
+    },
+    {
+      "country": "Spain",
+      "count": 6
+    },
+    {
+      "country": "Germany",
+      "count": 5
+    },
+    {
+      "country": "Japan",
+      "count": 5
+    },
+    {
+      "country": "Mexico",
+      "count": 3
+    }
+  ],
+  "rating_distribution": [
+    {
+      "rating": "TV-MA",
+      "count": 57
+    },
+    {
+      "rating": "R",
+      "count": 19
+    },
+    {
+      "rating": "TV-14",
+      "count": 15
+    },
+    {
+      "rating": "PG-13",
+      "count": 12
+    },
+    {
+      "rating": "PG",
+      "count": 12
+    },
+    {
+      "rating": "TV-PG",
+      "count": 3
+    },
+    {
+      "rating": "TV-G",
+      "count": 2
+    }
+  ],
+  "key_insights": [
+    "Catalog split is 49.2% Movies (59) and 50.8% TV Shows (61).",
+    "Peak release year in the dataset is 2019 with 19 titles.",
+    "Top genre is 'Dramas', and 43.3% of all titles carry an International tag.",
+    "Top producing country is 'United States' across 25 total represented countries.",
+    "Mature-rated content (TV-MA / R / NC-17) accounts for 63.3% of the catalog.",
+    "Median movie runtime is 120.0 minutes (IQR: 104.0\u2013135.0 min), while 37.7% of TV shows have 1 season."
+  ]
+}
